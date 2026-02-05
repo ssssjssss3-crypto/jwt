@@ -1,0 +1,24 @@
+/*
+  * 배열
+*/
+const arr = [1, 2, 3, 4, 5]
+
+
+// 콜백함수가 하는 일?
+// 객체(또는 배열)에서 요소를 하나 꺼낸 다음 
+// 매개변수를 그 요소로 전달하여 호출되는 콜백함수
+arr.forEach(function (a, b, c) {
+  // 데이터 , 인덱스 ,객체 통째로   arr.forEach(function (value, index, array) {
+  //console.log(`a : ${a}, b : ${b}, c : ${c}`)
+})
+
+// Map과 foreach의 만남
+let map = new Map()
+map.set(7, "seven")
+map.set(9, "nine")
+map.set(8, "eight")
+
+map.forEach(function (a, b, c) {
+  // 데이터(값), 키, 통째로  map.forEach(function (value, key, map) {
+  console.log(`a : ${a}, b : ${b}, c : ${c}`)
+})
